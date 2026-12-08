@@ -20,10 +20,18 @@ Analysis of historical video game sales for the online store *Ice*, to find what
 
 **Recommendation:** focus 2017 advertising on PS4 and Xbox One, and on Action and Shooter titles. Use critic scores as one signal of a game's potential, and tailor campaigns to each region.
 
+## How to run
+```bash
+pip install -r requirements.txt
+jupyter notebook notebook.ipynb
+```
+The notebook expects the data at `/datasets/games.csv`. The data belongs to TripleTen, so it isn't included here.
+
 ## Tools
 Python, pandas, NumPy, matplotlib, seaborn, SciPy, Jupyter Notebook
 
 ## Files
+- `requirements.txt`: Python packages needed
 - `notebook.ipynb`: the full analysis with charts
 
 ---
